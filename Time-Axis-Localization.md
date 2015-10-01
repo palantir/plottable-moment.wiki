@@ -38,3 +38,6 @@ timeScale.domain([startDate, endDate]);
 var timeAxis = new Plottable.Axes.Time(timeScale, "bottom");
 timeAxis.renderTo(svg);
 ```
+
+The resulting axis looks like:
+![screen shot 2015-10-01 at 4 16 04 pm](https://cloud.githubusercontent.com/assets/1448299/10236197/c7876c84-6857-11e5-90f8-ff0c68feb3ea.png)
