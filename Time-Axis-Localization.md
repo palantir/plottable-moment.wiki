@@ -19,6 +19,7 @@ timeAxis.renderTo(svg);
 ```
 
 The resulting axis looks like:
+
 ![screen shot 2015-10-01 at 4 05 48 pm](https://cloud.githubusercontent.com/assets/1448299/10236016/591110da-6856-11e5-9b4e-29635285bbf9.png)
 
 Another way is to load one of moment's locale javascript files.
@@ -40,4 +41,5 @@ timeAxis.renderTo(svg);
 ```
 
 The resulting axis looks like:
+
 ![screen shot 2015-10-01 at 4 16 04 pm](https://cloud.githubusercontent.com/assets/1448299/10236197/c7876c84-6857-11e5-90f8-ff0c68feb3ea.png)
