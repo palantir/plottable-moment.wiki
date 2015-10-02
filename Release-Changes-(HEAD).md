@@ -1,6 +1,8 @@
 ## Features
 ### Time Axis Localization
-Plottable-Moment supports multiple locales on Plottable's `Axes.Time`.  Plottable-Moment will override the default configuration list of `Axes.Time`, formatting it with the locale specified in Plottable-Moment.
+Plottable-Moment supports setting locales on Plottable's `Axes.Time`.  Using the moment.locale() endpoint, users can set predefined locales, or define their own. 
+
+Plottable-Moment will override the default configuration list of `Axes.Time`, formatting it with the locale specified.
 
 Example usage below:
 ```javascript
